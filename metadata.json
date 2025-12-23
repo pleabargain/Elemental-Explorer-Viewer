@@ -1,0 +1,5 @@
+{
+  "name": "Elemental Explorer Viewer",
+  "description": "A highly interactive, aesthetically pleasing Periodic Table of Elements. Features real-time usage examples on hover, Wikipedia integration, and AI-powered insights using Google Gemini.",
+  "requestFramePermissions": []
+}
